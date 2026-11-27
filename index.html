@@ -1,57 +1,207 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Portfólio | Nadijane Santos</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio — Nadijane Souza</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      margin-bottom: 28px;
+    }
+    h1 { font-size: 2rem; margin-bottom: 8px; color: var(--text); }
+    .subtitle { color: var(--accent); font-weight: 600; margin-bottom: 14px; }
+    p { color: var(--muted); }
+    .links { margin-top: 18px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 8px;
+    }
+    .btn.secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 1.35rem;
+      margin: 28px 0 14px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .card h3 { font-size: 1.1rem; color: var(--text); }
+    .card p { font-size: 0.94rem; }
+    .card a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .skills {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .skills strong { display: block; color: var(--accent); margin-bottom: 4px; }
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
+  <div class="container">
+    <header>
+      <h1>Nadijane Souza</h1>
+      <div class="subtitle">Desenvolvimento Web / Back-end • Análise de Dados &amp; BI • SecOps</div>
+      <p>
+        Construo aplicações back-end e front-end, modelos de dados, dashboards interativos e fluxos
+        operacionais de segurança com foco em organização, clareza na documentação e resolução prática de problemas.
+      </p>
+      <div class="links">
+        <a class="btn" href="https://github.com/Nadi0301" target="_blank" rel="noopener noreferrer">Ver GitHub</a>
+        <a class="btn secondary" href="#projetos">Explorar Projetos</a>
+      </div>
+    </header>
 
-  <header>
-    <h1>Nadijane Santos</h1>
-    <p>Estudante de Análise e Desenvolvimento de Sistemas</p>
-  </header>
+    <h2>Áreas de Atuação &amp; Tecnologias</h2>
+    <div class="skills">
+      <div>
+        <strong>Back-end &amp; APIs</strong>
+        <span>Node.js, TypeScript, JavaScript (ES6+), Express, Sequelize, MySQL, JWT, Docker</span>
+      </div>
+      <div>
+        <strong>Front-end</strong>
+        <span>React, TypeScript, Vite, Redux, HTML5, CSS3, Jest</span>
+      </div>
+      <div>
+        <strong>Dados &amp; Business Intelligence</strong>
+        <span>Modelagem dimensional (Star Schema), Power Query, DAX, Power BI</span>
+      </div>
+      <div>
+        <strong>SecOps &amp; Fluxos</strong>
+        <span>Integração de ferramentas, automação de tarefas e rastreabilidade</span>
+      </div>
+    </div>
 
-  <section id="sobre">
-    <h2>Sobre mim</h2>
-    <p>
-      Sou estudante de Análise e Desenvolvimento de Sistemas na Faculdade Impacta,
-      com certificações AWS e interesse em desenvolvimento web e cloud computing.
-    </p>
-  </section>
+    <h2 id="projetos">Projetos em Destaque</h2>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <h3>Futebol Clube</h3>
+          <p>API RESTful em Node.js, TypeScript, Sequelize e MySQL para gerenciamento de partidas, autenticação JWT e cálculo de classificação.</p>
+        </div>
+        <a href="https://github.com/Nadi0301/project-futebol-clube" target="_blank" rel="noopener noreferrer">Abrir repositório →</a>
+      </article>
 
-  <section id="habilidades">
-    <h2>Habilidades</h2>
-    <ul>
-      <li>HTML5</li>
-      <li>CSS3</li>
-      <li>JavaScript</li>
-      <li>AWS Cloud Practitioner</li>
-      <li>AWS Developer</li>
-      <li>Git & GitHub</li>
-    </ul>
-  </section>
+      <article class="card">
+        <div>
+          <h3>Forge Smith</h3>
+          <p>API REST em Node.js, TypeScript e MySQL estruturada em camadas, com validações de entrada e autenticação.</p>
+        </div>
+        <a href="https://github.com/Nadi0301/project-forge-smith" target="_blank" rel="noopener noreferrer">Abrir repositório →</a>
+      </article>
 
-  <section id="projetos">
-    <h2>Projetos</h2>
+      <article class="card">
+        <div>
+          <h3>Store Manager</h3>
+          <p>API para gestão de produtos e vendas com arquitetura em camadas, Node.js, Express e MySQL.</p>
+        </div>
+        <a href="https://github.com/Nadi0301/project-store-manager" target="_blank" rel="noopener noreferrer">Abrir repositório →</a>
+      </article>
 
-    <div class="projeto">
-      <h3>Portfólio Pessoal</h3>
-      <p>Site desenvolvido com HTML, CSS e JavaScript.</p>
-      
-  <section id="contato">
-    <h2>Contato</h2>
-    <p>Email: <strong>nadijane@hotmail.com</strong></p>
-    <p>LinkedIn: <a href="#" target="_blank">www.linkedin.com/in/nadijane-souza-</a></p>
-    <p>GitHub: <a href="#" target="_blank">Nadi0301</a></p>
-  </section>
+      <article class="card">
+        <div>
+          <h3>Blogs API</h3>
+          <p>Serviço back-end com autenticação JWT e operações completas para usuários, categorias e postagens.</p>
+        </div>
+        <a href="https://github.com/Nadi0301/blogs-api" target="_blank" rel="noopener noreferrer">Abrir repositório →</a>
+      </article>
 
-  <footer>
-    <p>© 2026 - Nadijane Santos</p>
-  </footer>
+      <article class="card">
+        <div>
+          <h3>Smart Wallet TS</h3>
+          <p>Aplicação em React e TypeScript para controle de despesas, conversão de moedas e gerenciamento de estado global.</p>
+        </div>
+        <a href="https://github.com/Nadi0301/project-smart-wallet-ts" target="_blank" rel="noopener noreferrer">Abrir repositório →</a>
+      </article>
 
-  <script src="script.js"></script>
+      <article class="card">
+        <div>
+          <h3>Music Tunes TS</h3>
+          <p>Aplicação em React, TypeScript e Vite para busca de álbuns, visualização de faixas e favoritos.</p>
+        </div>
+        <a href="https://github.com/Nadi0301/project-music-tunes-ts" target="_blank" rel="noopener noreferrer">Abrir repositório →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>Dashboard de Análise de Dados</h3>
+          <p>Relatório financeiro multipágina em Power BI com tratamento no Power Query, medidas DAX e foco em UX/UI.</p>
+        </div>
+        <a href="https://github.com/Nadi0301/dashboard-analise-dados" target="_blank" rel="noopener noreferrer">Abrir repositório →</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>SecOps Assistido</h3>
+          <p>Fluxo operacional integrando Linear, Orca e GitHub para acompanhamento e resolução de tarefas de segurança.</p>
+        </div>
+        <a href="https://github.com/Nadi0301/secops_assistido" target="_blank" rel="noopener noreferrer">Abrir repositório →</a>
+      </article>
+    </div>
+
+    <footer>
+      Nadijane Souza • <a href="https://github.com/Nadi0301" style="color: var(--accent); text-decoration: none;">github.com/Nadi0301</a>
+    </footer>
+  </div>
 </body>
 </html>
-``
