@@ -31,7 +31,20 @@
       border-radius: 14px;
       padding: 32px;
       margin-bottom: 28px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
     }
+    .avatar {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent);
+      flex-shrink: 0;
+    }
+    .hero-content { flex: 1; min-width: 240px; }
     h1 { font-size: 2rem; margin-bottom: 8px; color: var(--text); }
     .subtitle { color: var(--accent); font-weight: 600; margin-bottom: 14px; }
     p { color: var(--muted); }
@@ -100,15 +113,18 @@
 <body>
   <div class="container">
     <header>
-      <h1>Nadijane Souza</h1>
-      <div class="subtitle">Desenvolvimento Web / Back-end • Análise de Dados &amp; BI • SecOps</div>
-      <p>
-        Construo aplicações back-end e front-end, modelos de dados, dashboards interativos e fluxos
-        operacionais de segurança com foco em organização, clareza na documentação e resolução prática de problemas.
-      </p>
-      <div class="links">
-        <a class="btn" href="https://github.com/Nadi0301" target="_blank" rel="noopener noreferrer">Ver GitHub</a>
-        <a class="btn secondary" href="#projetos">Explorar Projetos</a>
+      <img class="avatar" src="nadijane.jpeg" alt="Fotografia de Nadijane Souza" />
+      <div class="hero-content">
+        <h1>Nadijane Souza</h1>
+        <div class="subtitle">Desenvolvimento Web / Back-end • Análise de Dados &amp; BI • SecOps</div>
+        <p>
+          Construo aplicações back-end e front-end, modelos de dados, dashboards interativos e fluxos
+          operacionais de segurança com foco em organização, clareza na documentação e resolução prática de problemas.
+        </p>
+        <div class="links">
+          <a class="btn" href="https://github.com/Nadi0301" target="_blank" rel="noopener noreferrer">Ver GitHub</a>
+          <a class="btn secondary" href="#projetos">Explorar Projetos</a>
+        </div>
       </div>
     </header>
 
